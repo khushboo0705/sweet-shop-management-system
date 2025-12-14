@@ -1,0 +1,87 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.auth-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-card h1 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 24px;
+}
+
+.auth-links {
+  margin-top: 20px;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 10px;
+  color: #666;
+}
+
+.auth-link a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+.admin-link {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.admin-link a {
+  color: #f44336;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.admin-link a:hover {
+  color: #d32f2f;
+}
+
+.auth-container.admin-login {
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+}
+
+.auth-card.admin-card {
+  border: 2px solid #f44336;
+}
+
+.auth-card.admin-card h1 {
+  color: #f44336;
+}
+
+.button-admin {
+  background-color: #f44336 !important;
+  color: white;
+}
+
+.button-admin:hover {
+  background-color: #d32f2f !important;
+}
+
